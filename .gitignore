@@ -7,3 +7,5 @@
 bin/
 obj/
 
+config.bat
+node_modules
